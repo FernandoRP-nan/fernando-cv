@@ -13,16 +13,16 @@ export const en: LocaleStrings = {
     available: 'Available · Remote / hybrid',
     role: 'Software Engineer · Full Stack',
     summary:
-      'Engineer with 3+ years in web and mobile. Production PWAs, Android with Compose, and Stripe, FCM, and WebSocket integrations.',
+      'Engineer with 3+ years in web and mobile. Production PWAs and SaaS, Android with Compose, and Stripe, Supabase, and WebSocket integrations.',
     ctaProjects: 'View projects',
     ctaContact: 'Contact',
     ctaPdf: 'Download CV (PDF)',
     stats: [
       { value: '3+', label: 'Years of experience' },
-      { value: '3', label: 'Production apps' },
+      { value: '4', label: 'Production apps' },
       { value: '13', label: 'Months on live PWA' },
     ],
-    orbit: ['Kotlin', 'Angular', 'Godot', 'Python'],
+    orbit: ['Kotlin', 'Compose', 'Angular', 'Python'],
   },
   sections: {
     about: {
@@ -80,7 +80,7 @@ export const en: LocaleStrings = {
     tools: 'Tools',
     patterns: 'Patterns',
   },
-  highlightProjectIds: ['pokedex', 'gallery-ayn', 'ia-obsidian'],
+  highlightProjectIds: ['invitaciones-app', 'uno-bank', 'cero-peliculas-compose'],
   profile: {
     name: 'Fernando Rodríguez Prianti',
     role: 'Software Engineer · Full Stack',
@@ -90,11 +90,11 @@ export const en: LocaleStrings = {
     linkedin: 'https://www.linkedin.com/in/fernando-rodríguez-732670140/',
     github: 'https://github.com/FernandoRP-nan',
     summary:
-      'Software Engineer with 3+ years in web and mobile. Production PWAs and portals (Angular, Laravel), Android apps with Jetpack Compose, and multi-repo ecosystems. Experience with Stripe payments, JWT/RBAC auth, FCM push, WebSockets, and Docker. Side projects with Python, Godot, Obsidian plugins, and local RAG (LangGraph + Ollama).',
+      'Software Engineer with 3+ years in web and mobile. Production PWAs and portals (Angular, Laravel), invitation SaaS (Next.js, Supabase), Android apps with Jetpack Compose, and multi-repo ecosystems. Experience with Stripe payments, JWT/RBAC auth, FCM push, WebSockets, and Docker. Side projects with Python, Godot, Obsidian plugins, and local RAG (LangGraph + Ollama).',
     objective:
       'Join multidisciplinary teams contributing on full stack or Android, prioritizing maintainable code and impactful delivery.',
     focusAreas: [
-      'Full stack web — Angular, Laravel, Node.js, React, PWA',
+      'Full stack web — Next.js, Angular, Laravel, Node.js, React, PWA',
       'Android — Compose, Hilt, Room, Retrofit, Paging, MVVM',
       'Integrations — Stripe, Firebase FCM, REST, WebSockets, JWT',
       'Light DevOps — Docker, GitHub Actions, Gradle, Vite',
@@ -142,8 +142,7 @@ export const en: LocaleStrings = {
       period: 'SEP 2021 — JUN 2024 · 33 months',
       tags: ['Kotlin', 'MVVM', 'Retrofit', 'Room'],
       highlights: [
-        'Mobile apps with API consumption in Scrum.',
-        'MVVM, Retrofit, Room, and Gradle.',
+        'Kotlin apps with MVVM, Retrofit, Room, and agile methodology.',
       ],
     },
     {
@@ -165,22 +164,22 @@ export const en: LocaleStrings = {
     {
       id: 'frameworks',
       title: 'Frameworks & runtimes',
-      items: ['Angular', 'Laravel', 'React', 'Node.js', 'Express', 'Spring Boot', 'Svelte', 'Godot', 'PWA'],
+      items: ['Angular', 'Laravel', 'Next.js', 'React', 'Node.js', 'Express', 'Spring Boot', 'Svelte', 'Godot', 'PWA'],
     },
     {
       id: 'android',
       title: 'Android',
-      items: ['Jetpack Compose', 'Hilt', 'Room', 'Retrofit', 'Paging', 'Coil', 'NDK', 'Biometric'],
+      items: ['Jetpack Compose', 'Hilt', 'Room', 'Retrofit', 'Paging', 'Coil', 'DataStore', 'NDK', 'Biometric'],
     },
     {
       id: 'databases',
       title: 'Databases',
-      items: ['MySQL', 'SQLite', 'CouchDB'],
+      items: ['MySQL', 'PostgreSQL', 'SQLite', 'CouchDB'],
     },
     {
       id: 'integrations',
       title: 'Integrations',
-      items: ['Stripe', 'Firebase FCM', 'WebSockets', 'REST API', 'JWT', 'Obsidian API', 'SAP ERP'],
+      items: ['Stripe', 'Mercado Pago', 'Supabase', 'Firebase FCM', 'WebSockets', 'REST API', 'JWT', 'Obsidian API', 'SAP ERP'],
     },
     {
       id: 'practices',
@@ -199,7 +198,7 @@ export const en: LocaleStrings = {
     {
       id: 'tools',
       title: 'Tools & DevOps',
-      items: ['Git', 'GitHub Actions', 'Docker', 'Android Studio', 'VS Code', 'Gradle', 'Vite'],
+      items: ['Git', 'GitHub Actions', 'Docker', 'Vercel', 'Android Studio', 'VS Code', 'Gradle', 'Vite'],
     },
     {
       id: 'ai',
@@ -228,6 +227,19 @@ export const en: LocaleStrings = {
       categories: ['web'],
       technologies: ['Angular', 'Laravel', 'Stripe', 'MySQL', 'FCM', 'WebSockets'],
       patterns: ['RBAC', 'JWT', 'WebSockets'],
+      featured: false,
+      status: 'production',
+    },
+    {
+      id: 'invitaciones-app',
+      title: 'Invitaciones App',
+      description:
+        'SaaS for digital wedding and event invitations: per-slug URLs, RSVP, gallery, Stripe/Mercado Pago checkout, and admin panel. Next.js + Supabase on Vercel.',
+      period: '2025–2026 · production',
+      categories: ['web'],
+      technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Stripe', 'Framer Motion', 'Vercel'],
+      patterns: ['SaaS', 'RBAC', 'RLS', 'Webhook-driven'],
+      demoUrl: 'https://invitaciones-app-three.vercel.app',
       featured: true,
       status: 'production',
     },
@@ -251,7 +263,7 @@ export const en: LocaleStrings = {
       categories: ['web'],
       technologies: ['PHP', 'MySQL', 'JavaScript', 'JWT'],
       patterns: ['RBAC', 'REST'],
-      featured: true,
+      featured: false,
       status: 'production',
     },
     {
@@ -267,14 +279,15 @@ export const en: LocaleStrings = {
       status: 'active',
     },
     {
-      id: 'gallery-android',
-      title: 'Gallery (Android)',
-      description: 'Native Compose gallery: albums, organize, MediaStore. Sibling of Gallery-AYN.',
-      period: '2025 · active',
+      id: 'galeria-ayn-android',
+      title: 'Galería AYN (Android)',
+      description:
+        'Android port of Galería AYN: photos and videos with Compose, Paging, Room, Coil, and SAF/MediaStore. Google Play oriented (v1.7).',
+      period: '2025–2026 · active',
       categories: ['android'],
-      technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Paging'],
+      technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Paging', 'Coil', 'DataStore', 'MediaStore'],
       patterns: ['MVVM', 'Repository'],
-      repoUrl: 'https://github.com/FernandoRP-nan/Gallery',
+      visibility: 'private',
       featured: false,
       status: 'active',
     },
@@ -288,7 +301,7 @@ export const en: LocaleStrings = {
       technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Paging', 'Retrofit', 'Biometric'],
       patterns: ['Clean Architecture', 'MVVM', 'Repository'],
       repoUrl: 'https://github.com/FernandoRP-nan/uno-bank',
-      featured: false,
+      featured: true,
       status: 'active',
     },
     {
@@ -301,13 +314,13 @@ export const en: LocaleStrings = {
       technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Retrofit', 'NDK', 'Coil'],
       patterns: ['Clean Architecture', 'MVVM', 'Repository'],
       repoUrl: 'https://github.com/FernandoRP-nan/cero-peliculas-compose',
-      featured: false,
+      featured: true,
       status: 'active',
     },
     {
       id: 'gallery-ayn',
-      title: 'Gallery AYN',
-      description: 'Python desktop + Svelte UI: gallery, organizer, and video.',
+      title: 'Galería AYN (Desktop)',
+      description: 'Python desktop app + Svelte UI: gallery, organizer, and video. PC version of the AYN ecosystem.',
       period: '2024 · production',
       categories: ['web', 'tools'],
       technologies: ['Python', 'Svelte', 'TypeScript', 'Vite'],
