@@ -11,14 +11,14 @@ export const es: LocaleStrings = {
   hero: {
     eyebrow: 'Portfolio & CV',
     available: 'Disponible · Remoto / híbrido',
-    role: 'Ingeniero de Software · Full Stack',
+    role: 'Ingeniero de Software · Android & Full Stack',
     summary:
-      'Ingeniero con 3+ años en web y móvil. PWAs y SaaS en producción, Android con Compose e integraciones Stripe, Supabase y WebSockets.',
+      'Ingeniero con 4+ años construyendo productos web y móviles en producción: PWA con pagos y tiempo real, SaaS con Next.js y Supabase, y Android moderno con Jetpack Compose.',
     ctaProjects: 'Ver proyectos',
     ctaContact: 'Contactar',
     ctaPdf: 'Descargar CV (PDF)',
     stats: [
-      { value: '3+', label: 'Años de experiencia' },
+      { value: '4+', label: 'Años de experiencia' },
       { value: '4', label: 'Apps en producción' },
       { value: '13', label: 'Meses en PWA real' },
     ],
@@ -80,17 +80,17 @@ export const es: LocaleStrings = {
     tools: 'Herramientas',
     patterns: 'Patrones',
   },
-  highlightProjectIds: ['invitaciones-app', 'uno-bank', 'cero-peliculas-compose'],
+  highlightProjectIds: ['tierra-de-perros', 'invitaciones-app', 'galeria-ayn-android', 'uno-bank'],
   profile: {
     name: 'Fernando Rodríguez Prianti',
-    role: 'Ingeniero de Software · Full Stack',
+    role: 'Ingeniero de Software · Android & Full Stack',
     location: 'Xalapa, Veracruz, México',
     email: 'fernando.rdz.prianti@gmail.com',
     phone: '+52 228 537 2622',
     linkedin: 'https://www.linkedin.com/in/fernando-rodríguez-732670140/',
     github: 'https://github.com/FernandoRP-nan',
     summary:
-      'Ingeniero de Software con 3+ años en web y móvil. PWAs y portales en producción (Angular, Laravel), SaaS de invitaciones (Next.js, Supabase), apps Android con Jetpack Compose y ecosistemas multi-repo. Experiencia en pagos Stripe, auth JWT/RBAC, push FCM, WebSockets y Docker. Side projects con Python, Godot, plugins Obsidian y RAG local (LangGraph + Ollama).',
+      'Ingeniero de Software con 4+ años de experiencia en productos web y móviles. He entregado una PWA en operación con Angular y Laravel —citas, tienda, pagos Stripe, chat WebSocket, push FCM y roles JWT/RBAC—, un SaaS de invitaciones con Next.js y Supabase, y apps Android con Jetpack Compose. También desarrollo side projects con Python, Godot, plugins de Obsidian y RAG local (LangGraph + Ollama).',
     objective:
       'Integrarme a equipos multidisciplinarios donde pueda aportar en full stack o Android, priorizando código mantenible y entregas con impacto.',
     focusAreas: [
@@ -222,7 +222,7 @@ export const es: LocaleStrings = {
     {
       id: 'tierra-de-perros',
       title: 'Tierra de Perros',
-      description: 'PWA entregada: citas, tienda, Stripe, chat y roles. Angular + Laravel. Sigue en operación.',
+      description: 'Producto entregado y en operación: construí la PWA de citas y tienda con pagos Stripe, chat en tiempo real, notificaciones push y roles de usuario.',
       period: '2024–2025 · 13 meses · entregado',
       categories: ['web'],
       technologies: ['Angular', 'Laravel', 'Stripe', 'MySQL', 'FCM', 'WebSockets'],
@@ -234,7 +234,7 @@ export const es: LocaleStrings = {
       id: 'invitaciones-app',
       title: 'Invitaciones App',
       description:
-        'SaaS de invitaciones digitales para bodas y eventos: URL por slug, RSVP, galería, checkout Stripe/Mercado Pago y panel admin. Next.js + Supabase en Vercel.',
+        'SaaS en producción que construí para invitaciones digitales: URL por evento, RSVP, galería, checkout con Stripe/Mercado Pago y panel de administración.',
       period: '2025–2026 · producción',
       categories: ['web'],
       technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Stripe', 'Framer Motion', 'Vercel'],
@@ -282,7 +282,7 @@ export const es: LocaleStrings = {
       id: 'galeria-ayn-android',
       title: 'Galería AYN (Android)',
       description:
-        'Port Android de Galería AYN: fotos y vídeos con Compose, Paging, Room, Coil y SAF/MediaStore. Orientado a Google Play (v1.7).',
+        'App Android activa de fotos y vídeos, orientada a Google Play: galería paginada, persistencia local y acceso a medios con SAF/MediaStore.',
       period: '2025–2026 · activo',
       categories: ['android'],
       technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Paging', 'Coil', 'DataStore', 'MediaStore'],
@@ -295,7 +295,7 @@ export const es: LocaleStrings = {
       id: 'uno-bank',
       title: 'Uno Bank',
       description:
-        'App móvil fintech: auth JWT, dashboard, movimientos paginados, biometría y capa de seguridad con backend simulado.',
+        'App Android fintech en desarrollo activo: autenticación JWT, dashboard, movimientos paginados, biometría y capa de seguridad con backend simulado.',
       period: '2026 · activo',
       categories: ['android'],
       technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Paging', 'Retrofit', 'Biometric'],

@@ -41,6 +41,24 @@ export function Hero() {
           <a href={PDF_PATHS[locale]} download className={styles.pdf}>
             {t.hero.ctaPdf}
           </a>
+          <a
+            href={t.profile.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className={styles.secondary}
+            aria-label="LinkedIn (se abre en una pestaña nueva)"
+          >
+            LinkedIn
+          </a>
+          <a
+            href={t.profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className={styles.secondary}
+            aria-label="GitHub (se abre en una pestaña nueva)"
+          >
+            GitHub
+          </a>
         </div>
 
         <div className={styles.stats}>
