@@ -49,19 +49,18 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
           {project.visibility === 'private' && (
             <Chip accent="#fbbf24">{t.visibility.private}</Chip>
           )}
-          {!compact && <span className={styles.status}>{t.status[project.status]}</span>}
+          <span className={styles.status}>{t.status[project.status]}</span>
         </div>
         <h3 className={styles.title}>{project.title}</h3>
         {project.period && <p className={styles.period}>{project.period}</p>}
         <p className={styles.description}>{project.description}</p>
       </div>
 
-      {!compact && (
-        <>
+      <>
           <div className={styles.section}>
             <span className={styles.label}>{labels.techLabel}</span>
             <div className={styles.tags}>
-              {project.technologies.map((tech) => (
+              {(compact ? project.technologies.slice(0, 5) : project.technologies).map((tech) => (
                 <span key={tech} className={styles.tag}>
                   {tech}
                 </span>
@@ -69,7 +68,7 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
             </div>
           </div>
 
-          {project.patterns.length > 0 && (
+          {!compact && project.patterns.length > 0 && (
             <div className={styles.section}>
               <span className={styles.label}>{labels.patternsLabel}</span>
               <div className={styles.tags}>
@@ -81,8 +80,7 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
               </div>
             </div>
           )}
-        </>
-      )}
+      </>
 
       {(project.repoUrl || project.demoUrl) && (
         <div className={styles.links}>

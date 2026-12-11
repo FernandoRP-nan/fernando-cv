@@ -18,8 +18,8 @@ export function usePageMeta(locale: 'es' | 'en', t: LocaleStrings) {
   useEffect(() => {
     const title =
       locale === 'es'
-        ? `${t.profile.name} | CV & Portfolio`
-        : `${t.profile.name} | CV & Portfolio`;
+        ? `${t.profile.name} | Android & Full Stack`
+        : `${t.profile.name} | Android & Full Stack`;
 
     const description = t.profile.summary.slice(0, 160);
 
