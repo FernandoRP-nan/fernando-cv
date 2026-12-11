@@ -244,6 +244,19 @@ export const en: LocaleStrings = {
       status: 'production',
     },
     {
+      id: 'herramientas-mx',
+      title: 'HerramientasMX',
+      description:
+        'Free tools for Mexico that run 100% in the browser: CFDI XML-to-Excel converter, severance (finiquito), 2026 income tax (ISR), Christmas bonus (aguinaldo) and VAT (IVA) calculators, and RFC, CURP and CLABE validators. Static site published on GitHub Pages.',
+      period: '2026 · published',
+      categories: ['web', 'tools'],
+      technologies: ['Python', 'JavaScript', 'HTML/CSS', 'GitHub Pages'],
+      patterns: ['Static Site Generation', 'Client-side Processing'],
+      repoUrl: 'https://github.com/FernandoRP-nan/herramientas-mx',
+      featured: true,
+      status: 'production',
+    },
+    {
       id: 'punto-venta',
       title: 'Point of Sale',
       description: 'POS with inventory, sales, and reports. Node.js + React.',
@@ -289,6 +302,19 @@ export const en: LocaleStrings = {
       patterns: ['MVVM', 'Repository'],
       visibility: 'private',
       featured: false,
+      status: 'active',
+    },
+    {
+      id: 'metatron',
+      title: 'Metatrón',
+      description:
+        'Personal organization Android app: interconnected notes, tasks, journal and calendar, with an agenda of upcoming events and deadlines, Google Calendar sync, and automations.',
+      period: 'In active development',
+      categories: ['android'],
+      technologies: ['Kotlin', 'Jetpack Compose', 'Room', 'DataStore', 'WorkManager', 'OkHttp'],
+      patterns: ['Offline-first', 'EAV Templates'],
+      visibility: 'private',
+      featured: true,
       status: 'active',
     },
     {
