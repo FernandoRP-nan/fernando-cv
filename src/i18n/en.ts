@@ -17,6 +17,8 @@ export const en: LocaleStrings = {
     ctaProjects: 'View projects',
     ctaContact: 'Contact',
     ctaPdf: 'Download CV (PDF)',
+    ctaPdfAndroid: 'Android CV (PDF)',
+    ctaPdfFullstack: 'Full Stack CV (PDF)',
     stats: [
       { value: '4+', label: 'Years of experience' },
       { value: '4', label: 'Production apps' },

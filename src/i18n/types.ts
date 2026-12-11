@@ -12,6 +12,8 @@ export interface LocaleStrings {
     ctaProjects: string;
     ctaContact: string;
     ctaPdf: string;
+    ctaPdfAndroid: string;
+    ctaPdfFullstack: string;
     stats: { value: string; label: string }[];
     orbit: string[];
   };
